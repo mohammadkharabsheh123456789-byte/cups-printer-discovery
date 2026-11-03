@@ -1,0 +1,12 @@
+[
+  {
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 40000,
+    "dport": 631,
+    "alert_type": "malformed_discovery",
+    "message": "UDP/631 packet does not match expected discovery format",
+    "payload": "0 3 http://172.18.0.1:8631/printers/Malformed_Printer \"DAT250 isolated lab\" \"broken \" field\""
+  }
+]

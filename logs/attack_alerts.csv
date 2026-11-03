@@ -1,0 +1,3 @@
+alert_type,dport,dst,message,payload,protocol,sport,src
+malformed_discovery,631,172.18.0.2,UDP/631 packet does not match the expected discovery format,"ter""",UDP,53,172.18.0.1
+malformed_discovery,631,172.18.0.2,UDP/631 packet does not match the expected discovery format,"ter""",UDP,53,172.18.0.1

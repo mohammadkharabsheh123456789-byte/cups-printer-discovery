@@ -1,0 +1,27 @@
+[
+  {
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 40000,
+    "dport": 631,
+    "alert_type": "unauthorized_advertisement",
+    "message": "Printer advertisement came from a non-allowlisted source",
+    "printer_uri": "http://172.18.0.1:9999/printers/Variation_Port",
+    "location": "DAT250 isolated lab",
+    "info": "Authorized test printer",
+    "printer_type": "0",
+    "printer_state": "3"
+  },
+  {
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 40000,
+    "dport": 631,
+    "alert_type": "unexpected_printer_port",
+    "message": "Printer URI uses an unexpected port",
+    "printer_uri": "http://172.18.0.1:9999/printers/Variation_Port",
+    "expected_port": 8631
+  }
+]

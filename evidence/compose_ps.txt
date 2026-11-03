@@ -1,0 +1,2 @@
+NAME                    IMAGE                       COMMAND                  SERVICE   CREATED         STATUS         PORTS
+cve-2024-47177-cups-1   vulhub/cups-browsed:2.0.1   "bash /docker-entryp…"   cups      4 minutes ago   Up 4 minutes   0.0.0.0:631->631/tcp, 0.0.0.0:631->631/udp, [::]:631->631/tcp, [::]:631->631/udp

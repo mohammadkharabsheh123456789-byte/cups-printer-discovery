@@ -1,0 +1,15 @@
+cups-1  | Starting system message bus: dbus.
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 Reading command line option --debug, turning on debug mode (Log on standard error).
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 cups-browsed version 2.0.1 starting.
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 Reading config: BrowseRemoteProtocols dnssd cups
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 No "Browse..." line at all, accept all servers ("BrowseOrder Deny,Allow").
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 main() in THREAD 139629475025856
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 cups-browsed: Creating http connection to local CUPS daemon via domain socket: /run/cups/cups.sock
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 update_netifs() in THREAD 139629475025856
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 Network interfaces: lo (127.0.0.1, localhost), eth0 (172.18.0.2, 400b59081bf4, 172.18.0.2*), lo (::1)
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 cups-browsed [BrowsePoll /run/cups/cups.sock:0]: IPP-Create-Subscription
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 cups-browsed [BrowsePoll /run/cups/cups.sock:0]: subscription ID=1
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 cups-browsed (): cupsEnumDests
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 Could not determine system default printer!
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 Using signal handler SIGACTION
+cups-1  | Sat Oct 31 12:49:29 2026 139629475025856 listening

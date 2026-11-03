@@ -1,0 +1,264 @@
+[
+    {
+        "Id": "400b59081bf4c9ced37b005d0212462988a854ad097def6bed3ea8f337bfb5d7",
+        "Created": "2026-10-31T12:49:28.137732585Z",
+        "Path": "bash",
+        "Args": [
+            "/docker-entrypoint.sh",
+            "cups-browsed",
+            "--debug"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 3135,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-10-31T12:49:28.507176188Z",
+            "FinishedAt": "0001-01-01T00:00:00Z"
+        },
+        "Image": "sha256:0e0a3be9a2ddd19898be23ebe1bc57ce0fc3aec7370aab7e9b6e8e601092e578",
+        "ResolvConfPath": "/var/lib/docker/containers/400b59081bf4c9ced37b005d0212462988a854ad097def6bed3ea8f337bfb5d7/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/400b59081bf4c9ced37b005d0212462988a854ad097def6bed3ea8f337bfb5d7/hostname",
+        "HostsPath": "/var/lib/docker/containers/400b59081bf4c9ced37b005d0212462988a854ad097def6bed3ea8f337bfb5d7/hosts",
+        "LogPath": "/var/lib/docker/containers/400b59081bf4c9ced37b005d0212462988a854ad097def6bed3ea8f337bfb5d7/400b59081bf4c9ced37b005d0212462988a854ad097def6bed3ea8f337bfb5d7-json.log",
+        "Name": "/cve-2024-47177-cups-1",
+        "RestartCount": 0,
+        "Driver": "overlay2",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "docker-default",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "json-file",
+                "Config": {}
+            },
+            "NetworkMode": "cve-2024-47177_default",
+            "PortBindings": {
+                "631/tcp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "631"
+                    }
+                ],
+                "631/udp": [
+                    {
+                        "HostIp": "",
+                        "HostPort": "631"
+                    }
+                ]
+            },
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": false,
+            "SecurityOpt": null,
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 0,
+            "NanoCpus": 0,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 0,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/asound",
+                "/proc/acpi",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/sys/firmware",
+                "/sys/devices/virtual/powercap"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "GraphDriver": {
+            "Data": {
+                "ID": "400b59081bf4c9ced37b005d0212462988a854ad097def6bed3ea8f337bfb5d7",
+                "LowerDir": "/var/lib/docker/overlay2/ff4ed58677c351b4d58511ad511448bf242fef7236aab63d9e606fad0911d7c2-init/diff:/var/lib/docker/overlay2/53b71bb2a4638bbc9f875c143d7fce7380d7456f7db93fd6e6539a824a47ebad/diff:/var/lib/docker/overlay2/96d3850b1951c95ee00441e9e4758e8ba9c984ed3df5516d9ebc983a784b9e71/diff:/var/lib/docker/overlay2/c06ba17f748fcbf430a581de78422cfbd17f7f8e3bb83453e5358d3eaeacb52f/diff:/var/lib/docker/overlay2/c74a2d7a4e634810981abb70ebf390fab6be8b6297efbdd76697687f4f1e6161/diff",
+                "MergedDir": "/var/lib/docker/overlay2/ff4ed58677c351b4d58511ad511448bf242fef7236aab63d9e606fad0911d7c2/merged",
+                "UpperDir": "/var/lib/docker/overlay2/ff4ed58677c351b4d58511ad511448bf242fef7236aab63d9e606fad0911d7c2/diff",
+                "WorkDir": "/var/lib/docker/overlay2/ff4ed58677c351b4d58511ad511448bf242fef7236aab63d9e606fad0911d7c2/work"
+            },
+            "Name": "overlay2"
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "400b59081bf4",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "631/tcp": {},
+                "631/udp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+            ],
+            "Cmd": [
+                "cups-browsed",
+                "--debug"
+            ],
+            "Image": "vulhub/cups-browsed:2.0.1",
+            "Volumes": null,
+            "WorkingDir": "",
+            "Entrypoint": [
+                "bash",
+                "/docker-entrypoint.sh"
+            ],
+            "OnBuild": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "ef7c69857d4fb17f33ada79f3519e0235140d3d7e71ab6502f58f6088acfdef3",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:0e0a3be9a2ddd19898be23ebe1bc57ce0fc3aec7370aab7e9b6e8e601092e578",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "cve-2024-47177",
+                "com.docker.compose.project.config_files": "/home/kali/cups-assignment/vulhub/cups-browsed/CVE-2024-47177/docker-compose.yml",
+                "com.docker.compose.project.working_dir": "/home/kali/cups-assignment/vulhub/cups-browsed/CVE-2024-47177",
+                "com.docker.compose.service": "cups",
+                "com.docker.compose.version": "2.40.3",
+                "phith0n": "phithon <root@leavesongs.com>"
+            }
+        },
+        "NetworkSettings": {
+            "Bridge": "",
+            "SandboxID": "ca65609cb257ad81b3614d39d29fa3744acf8b2470a75f7b4723293723d9db47",
+            "SandboxKey": "/var/run/docker/netns/ca65609cb257",
+            "Ports": {
+                "631/tcp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "631"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "631"
+                    }
+                ],
+                "631/udp": [
+                    {
+                        "HostIp": "0.0.0.0",
+                        "HostPort": "631"
+                    },
+                    {
+                        "HostIp": "::",
+                        "HostPort": "631"
+                    }
+                ]
+            },
+            "HairpinMode": false,
+            "LinkLocalIPv6Address": "",
+            "LinkLocalIPv6PrefixLen": 0,
+            "SecondaryIPAddresses": null,
+            "SecondaryIPv6Addresses": null,
+            "EndpointID": "",
+            "Gateway": "",
+            "GlobalIPv6Address": "",
+            "GlobalIPv6PrefixLen": 0,
+            "IPAddress": "",
+            "IPPrefixLen": 0,
+            "IPv6Gateway": "",
+            "MacAddress": "",
+            "Networks": {
+                "cve-2024-47177_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "cve-2024-47177-cups-1",
+                        "cups"
+                    ],
+                    "MacAddress": "1e:5b:5b:70:ba:61",
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "f81cc57d049cfbf0e77015c0dfef36bad0107809f11fe0c1523d0947ea5fb9f5",
+                    "EndpointID": "973069a2303c96388136b4f2bee4803aefa3b1647c8e86165f5a8bf98cd39f8f",
+                    "Gateway": "172.18.0.1",
+                    "IPAddress": "172.18.0.2",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "cve-2024-47177-cups-1",
+                        "cups",
+                        "400b59081bf4"
+                    ]
+                }
+            }
+        }
+    }
+]

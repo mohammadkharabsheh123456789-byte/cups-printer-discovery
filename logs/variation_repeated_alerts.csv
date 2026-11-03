@@ -1,0 +1,7 @@
+alert_type,message,src,dst,protocol,sport,dport,printer_uri,location,info,count
+unauthorized_advertisement,Printer advertisement came from a non-allowlisted source,172.18.0.1,172.18.0.2,UDP,40000,631,http://172.18.0.1:8631/printers/Repeated_Printer,DAT250 isolated lab,Authorized test printer,
+unauthorized_advertisement,Printer advertisement came from a non-allowlisted source,172.18.0.1,172.18.0.2,UDP,40000,631,http://172.18.0.1:8631/printers/Repeated_Printer,DAT250 isolated lab,Authorized test printer,
+unauthorized_advertisement,Printer advertisement came from a non-allowlisted source,172.18.0.1,172.18.0.2,UDP,40000,631,http://172.18.0.1:8631/printers/Repeated_Printer,DAT250 isolated lab,Authorized test printer,
+unauthorized_advertisement,Printer advertisement came from a non-allowlisted source,172.18.0.1,172.18.0.2,UDP,40000,631,http://172.18.0.1:8631/printers/Repeated_Printer,DAT250 isolated lab,Authorized test printer,
+unauthorized_advertisement,Printer advertisement came from a non-allowlisted source,172.18.0.1,172.18.0.2,UDP,40000,631,http://172.18.0.1:8631/printers/Repeated_Printer,DAT250 isolated lab,Authorized test printer,
+repeated_discovery,Repeated printer-discovery messages detected,172.18.0.1,,,,,,,,5

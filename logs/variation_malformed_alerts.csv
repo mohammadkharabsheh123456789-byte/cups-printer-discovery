@@ -1,0 +1,2 @@
+alert_type,message,src,dst,protocol,sport,dport,printer_uri,location,info,count
+malformed_discovery,UDP/631 packet does not match expected discovery format,172.18.0.1,172.18.0.2,UDP,40000,631,,,,

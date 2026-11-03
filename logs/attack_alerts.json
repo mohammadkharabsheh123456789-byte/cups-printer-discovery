@@ -1,0 +1,22 @@
+[
+  {
+    "alert_type": "malformed_discovery",
+    "message": "UDP/631 packet does not match the expected discovery format",
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 53,
+    "dport": 631,
+    "payload": "ter\""
+  },
+  {
+    "alert_type": "malformed_discovery",
+    "message": "UDP/631 packet does not match the expected discovery format",
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 53,
+    "dport": 631,
+    "payload": "ter\""
+  }
+]

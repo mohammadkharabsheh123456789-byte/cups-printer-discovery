@@ -1,0 +1,78 @@
+[
+  {
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 40000,
+    "dport": 631,
+    "alert_type": "unauthorized_advertisement",
+    "message": "Printer advertisement came from a non-allowlisted source",
+    "printer_uri": "http://172.18.0.1:8631/printers/Repeated_Printer",
+    "location": "DAT250 isolated lab",
+    "info": "Authorized test printer",
+    "printer_type": "0",
+    "printer_state": "3"
+  },
+  {
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 40000,
+    "dport": 631,
+    "alert_type": "unauthorized_advertisement",
+    "message": "Printer advertisement came from a non-allowlisted source",
+    "printer_uri": "http://172.18.0.1:8631/printers/Repeated_Printer",
+    "location": "DAT250 isolated lab",
+    "info": "Authorized test printer",
+    "printer_type": "0",
+    "printer_state": "3"
+  },
+  {
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 40000,
+    "dport": 631,
+    "alert_type": "unauthorized_advertisement",
+    "message": "Printer advertisement came from a non-allowlisted source",
+    "printer_uri": "http://172.18.0.1:8631/printers/Repeated_Printer",
+    "location": "DAT250 isolated lab",
+    "info": "Authorized test printer",
+    "printer_type": "0",
+    "printer_state": "3"
+  },
+  {
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 40000,
+    "dport": 631,
+    "alert_type": "unauthorized_advertisement",
+    "message": "Printer advertisement came from a non-allowlisted source",
+    "printer_uri": "http://172.18.0.1:8631/printers/Repeated_Printer",
+    "location": "DAT250 isolated lab",
+    "info": "Authorized test printer",
+    "printer_type": "0",
+    "printer_state": "3"
+  },
+  {
+    "src": "172.18.0.1",
+    "dst": "172.18.0.2",
+    "protocol": "UDP",
+    "sport": 40000,
+    "dport": 631,
+    "alert_type": "unauthorized_advertisement",
+    "message": "Printer advertisement came from a non-allowlisted source",
+    "printer_uri": "http://172.18.0.1:8631/printers/Repeated_Printer",
+    "location": "DAT250 isolated lab",
+    "info": "Authorized test printer",
+    "printer_type": "0",
+    "printer_state": "3"
+  },
+  {
+    "alert_type": "repeated_discovery",
+    "message": "Repeated printer-discovery messages detected",
+    "src": "172.18.0.1",
+    "count": 5
+  }
+]

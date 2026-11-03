@@ -1,0 +1,2 @@
+-N DOCKER-USER
+-A DOCKER-USER -p udp -m udp --dport 631 -j DROP
